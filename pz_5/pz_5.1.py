@@ -11,11 +11,12 @@ while True:
     except ValueError:
         print("Ошибка! Нужно ввести целое число.")
 
-string = ""
-i = 0
+def Simvols(n):
+    string = ""
+    i = 0
+    while i < n:
+        string += "*"
+        i += 1
+    return string
 
-while i < n:
-    string += "*"
-    i += 1
-
-print("Полученная строка:", string)
+print(Simvols(n))
