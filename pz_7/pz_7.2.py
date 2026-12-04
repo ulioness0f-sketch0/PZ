@@ -8,32 +8,28 @@ while True:
         if text == "":
             print("Ошибка! Строка не должна быть пустой.")
             continue
-
-        result = ""
-        i = 0
-
-        while i < len(text):
-            C = text[i]
-
-            if 'а' <= C <= 'я':
-                if C == 'я':
-                    result += 'а'
-                else:
-                    result += chr(ord(C) + 1)
-
-            elif 'А' <= C <= 'Я':
-                if C == 'Я':
-                    result += 'А'
-                else:
-                    result += chr(ord(C) + 1)
-
-            else:
-                result += C
-
-            i += 1
-
-        print("Зашифрованная строка:", result)
         break
 
     except ValueError:
         print("Ошибка ввода!")
+
+result = ""
+i = 0
+while i < len(text):
+    C = text[i]
+    if 'а' <= C <= 'я':
+        if C == 'я':
+            result += 'а'
+        else:
+            result += chr(ord(C) + 1)
+
+    elif 'А' <= C <= 'Я':
+        if C == 'Я':
+            result += 'А'
+        else:
+            result += chr(ord(C) + 1)
+
+    else:
+        result += C
+    i += 1
+print("Зашифрованная строка:", result)
