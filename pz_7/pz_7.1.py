@@ -8,17 +8,17 @@ while True:
             print("Ошибка! Нужно ввести только один символ.")
             continue
 
-        if C.isdigit():
-            print("digit")
-
-        elif C.isascii() and C.isalpha():
-            print("lat")
-
-        elif C.isalpha():
-            print("rus")
-
-        else:
-            print("Ошибка! Введите цифру или букву.")
         break
     except ValueError:
         print("Ошибка ввода!")
+
+if C.isdigit():
+    print("digit")
+
+elif C.isascii() and C.isalpha():
+    print("lat")
+
+elif C.isalpha():
+    print("rus")
+else:
+    print("Символ не является буквой или цифрой.")
